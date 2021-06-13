@@ -52,6 +52,5 @@ Generation of the pdf report: <br>
 <br> 
 ### References
 GONZALEZ, R. C., WOODS, R. E. Processamento de Imagens Digitais. Editora Edgard Blucher, ISBN São Paulo, 2000. <br>
-Support MathWorks, 2021. Disponível em: https://www.mathworks.com/help/. Acesso em: 10 de abr. de 2021. <br>
-Installation Packages, 2021. Disponível em: https://octave.sourceforge.io/. Acesso em: 10 de abr. de 2021.
+Support MathWorks, 2021. Disponível em: https://www.mathworks.com/help/. Acesso em: 13 de jun. de 2021. <br>
 
