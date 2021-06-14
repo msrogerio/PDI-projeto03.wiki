@@ -1,4 +1,4 @@
-# Project 1 - PDI
+# Project 3 - PDI
 ## (Intensity Transformations and Spatial Filtering)
 <br>
 (1.1) Define the studied intensity transforms. <br>
